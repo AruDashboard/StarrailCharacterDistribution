@@ -24,7 +24,7 @@ export interface CharacterTableData {
 }
 
 const CHARACTERS: CharacterTableData = {
-  version: '4.6',
+  version: '4.8',
   rows: [
     {
       key: '物理',
@@ -248,6 +248,13 @@ const CHARACTERS: CharacterTableData = {
 
     //  4.6
     { name: '真珠', element: '冰', path: '欢愉', rank: 5, image: '真珠.avif' },
+
+    //  4.7
+    { name: '星神★阿哈', element: '量子', path: '欢愉', rank: 5, image: '星神★阿哈.avif' },
+
+    //  4.8
+    { name: '艾莲', element: '冰', path: '毁灭', rank: 5, image: '艾莲.avif' },
+    { name: '耀嘉音', element: '量子', path: '同谐', rank: 5, image: '耀嘉音.avif' },
   ],
 };
 
