@@ -24,7 +24,7 @@ export interface CharacterTableData {
 }
 
 const CHARACTERS: CharacterTableData = {
-  version: '4.8',
+  version: '5.0',
   rows: [
     {
       key: '物理',
@@ -91,6 +91,10 @@ const CHARACTERS: CharacterTableData = {
     {
       key: '欢愉',
       image: '欢愉.webp',
+    },
+    {
+      key: '终末',
+      image: '终末.webp',
     },
   ],
   characters: [
@@ -255,6 +259,11 @@ const CHARACTERS: CharacterTableData = {
     //  4.8
     { name: '艾莲', element: '冰', path: '毁灭', rank: 5, image: '艾莲.avif' },
     { name: '耀嘉音', element: '量子', path: '同谐', rank: 5, image: '耀嘉音.avif' },
+
+    //  5.0
+    { name: '流萤•末光', element: '火', path: '终末', rank: 5, image: '流萤•末光.avif' },
+    { name: '失乡客', element: '物理', path: '同谐', rank: 5, image: '失乡客.avif' },
+    { name: '开拓者•终末', element: '风', path: '终末', rank: 5, image: '开拓者•终末.avif' },
   ],
 };
 
